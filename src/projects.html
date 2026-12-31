@@ -4,38 +4,36 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favico1.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Projects</title>
+    <title>Projects | Sarthak Pawar</title>
     <script type="module" src="/src/main.js"></script>
   </head>
-  <body>
-    <main
-      class="min-h-screen bg-[#111318] flex flex-col items-center px-6 py-4 text-center md:h-screen md:overflow-hidden"
-    >
+  <body class="bg-[#111318] text-[#F0F4F8]">
+    <main class="min-h-screen flex flex-col items-center px-6 py-4">
       <!-- navigation -->
       <div
-        class="w-full max-w-8xl flex flex-wrap rounded-lg text-[#F0F4F8] px-6 py-3 shrink-0"
+        class="w-full max-w-7xl flex flex-wrap rounded-lg px-2 py-3 shrink-0"
       >
         <nav
-          class="w-full max-w-6xl flex flex-col md:flex md:flex-row items-center"
+          class="w-full flex flex-col md:flex-row items-center justify-between"
         >
           <div class="px-3 py-4 border border-[#B6E36A] border-y-0 rounded-xl">
             <h1 class="text-4xl font-semibold font-serif text-[#F1F0EB]">
               Sarthak
             </h1>
           </div>
-          <ul
-            class="hidden md:flex w-full items-center justify-end gap-10 text-xl"
-          >
+          <ul class="hidden md:flex items-center justify-end gap-10 text-xl">
             <li><a href="/">Home</a></li>
             <li><a href="/src/about.html">About Me</a></li>
-            <li><a href="/src/projects.html">Projects</a></li>
+            <li>
+              <a href="/src/projects.html" class="text-[#B6E36A]">Projects</a>
+            </li>
             <li><a href="/src/Services.html">Services</a></li>
             <li><a href="/src/contact.html">Contact</a></li>
           </ul>
 
           <button
             id="menu-btn"
-            class="block md:hidden text-[#F0F4F8] text-2xl mt-8"
+            class="block md:hidden text-[#F0F4F8] text-2xl mt-6"
           >
             ☰
           </button>
@@ -43,7 +41,9 @@
             <ul class="flex flex-col items-center gap-4 text-sm py-4">
               <li><a href="/">Home</a></li>
               <li><a href="/src/about.html">About Me</a></li>
-              <li><a href="/src/projects.html">Projects</a></li>
+              <li>
+                <a href="/src/projects.html" class="text-[#B6E36A]">Projects</a>
+              </li>
               <li><a href="/src/Services.html">Services</a></li>
               <li><a href="/src/contact.html">Contact</a></li>
             </ul>
@@ -51,298 +51,49 @@
         </nav>
       </div>
 
-      <!-- headings -->
-      <section class="flex mb-2 justify-evenly w-full px-6 py-2 shrink-0">
-        <div>
-          <p class="text-white text-3xl border-[#B6E36A] rounded-2xl p-2">
-            01 / WEB DEVELOPMENT
-          </p>
-        </div>
-        <div>
-          <p class="text-white text-3xl border-[#B6E36A] rounded-2xl p-2">
-            02 / VIDEO EDITING & MOTION
-          </p>
+      <!-- heading & tab toggle -->
+      <section class="w-full max-w-7xl text-center mt-8 mb-10 px-4">
+        <h2 class="text-3xl md:text-4xl font-semibold text-[#F1F0EB] mb-3">
+          Selected Work
+        </h2>
+        <p class="text-[#8e98a8] text-sm md:text-base max-w-xl mx-auto mb-8">
+          Switch between short-form video edits and full-stack web projects.
+        </p>
+
+        <div
+          class="inline-flex items-center gap-3 p-1.5 rounded-2xl bg-[#1D222B] border border-[#6C7A91]/30"
+        >
+          <button
+            id="tab-video"
+            type="button"
+            class="px-5 py-2.5 rounded-xl text-sm font-medium transition-all cursor-pointer bg-[#B6E36A] text-[#111318]"
+          >
+            01 / Video Editing
+          </button>
+          <button
+            id="tab-web"
+            type="button"
+            class="px-5 py-2.5 rounded-xl text-sm font-medium transition-all cursor-pointer text-gray-300 hover:text-white"
+          >
+            02 / Web Development
+          </button>
         </div>
       </section>
 
       <!-- cards container -->
-
-      <section
-        class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-7xl mx-auto md:flex-1 md:min-h-0 px-4 py-2"
-      >
+      <section class="w-full max-w-7xl flex-1 px-2 pb-12">
         <div
-          class="grid grid-cols-1 w-full gap-6 md:h-full md:overflow-y-auto md:pr-2 content-start"
-        >
-          <div
-            class="bg-[#1D222B] w-full rounded-lg border border-[#6C7A91] flex flex-col justify-center gap-5 mt-3"
-          >
-            <p class="text-white text-xl p-3">The Warm Table — Café Website</p>
-            <img
-              src="/thewarmtale.png"
-              alt=""
-              class="object-center w-full block rounded-lg"
-            />
-            <p class="font-semibold text-[#B6E36A]">The Warm Table</p>
-            <p class="text-[#8e98a8]">
-              I built this website for a fictional café to practice creating a
-              clean, welcoming online experience for a small business. It
-              includes a menu, information about the café, opening hours, and a
-              section where visitors can find out how to visit. I also worked on
-              making the layout look good on mobile screens.
-            </p>
-            <div class="flex justify-evenly ml-4 flex-wrap">
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Html</span
-              >
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Tailwind Css</span
-              >
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Java Script</span
-              >
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Vite</span
-              >
-            </div>
-            <div class="flex justify-around mb-4">
-              <p>
-                <a
-                  href="https://thewarmtable.netlify.app/"
-                  class="text-white border border-[#B6E36A] rounded-2xl p-2 text-xs"
-                  >View Website</a
-                >
-              </p>
-              <p>
-                <a
-                  href="https://github.com/Skiller969/The-Warm-table-"
-                  class="text-white border border-[#B6E36A] rounded-2xl p-2 text-xs"
-                  >Source Code
-                </a>
-              </p>
-            </div>
-          </div>
-
-          <div
-            class="bg-[#1D222B] w-full rounded-lg border border-[#6C7A91] flex flex-col justify-center gap-5 mt-9"
-          >
-            <p class="text-white text-xl p-3">
-              Grovio — Grocery Shopping Website
-            </p>
-
-            <img
-              src="/grovio.png"
-              alt="Grovio grocery shopping website"
-              class="object-center w-full block rounded-lg"
-            />
-
-            <p class="font-semibold text-[#B6E36A]">Grovio</p>
-
-            <p class="text-[#8e98a8]">
-              I built Grovio to explore how an online grocery store works. The
-              project includes product listings and a shopping cart, and I also
-              worked on user authentication using Supabase. It helped me
-              understand how a website's frontend can connect with a database.
-            </p>
-
-            <div class="flex gap-2 ml-4 flex-wrap justify-evenly">
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Next.js</span
-              >
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >JavaScript</span
-              >
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Supabase</span
-              >
-            </div>
-
-            <div class="flex justify-around mb-4">
-              <p>
-                <a
-                  href="https://github.com/Skiller969/grovio-rebuilt"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-white border border-[#B6E36A] rounded-2xl p-2 text-xs"
-                  >View Source Code</a
-                >
-              </p>
-            </div>
-          </div>
-          <div
-            class="bg-[#1D222B] w-full rounded-lg border border-[#6C7A91] flex flex-col justify-center gap-5 mt-9"
-          >
-            <p class="text-white text-xl p-3">Digital Clock — Web Project</p>
-
-            <img
-              src="/theclock.png"
-              alt="Digital clock website"
-              class="object-center w-full block rounded-lg"
-            />
-
-            <p class="font-semibold text-[#B6E36A]">Digital Clock</p>
-
-            <p class="text-[#8e98a8]">
-              This was one of my early web development projects. I built a
-              digital clock to practise JavaScript and learn how to update a
-              webpage dynamically. It was a simple project, but it helped me get
-              more comfortable working with HTML, CSS, and JavaScript.
-            </p>
-
-            <div class="flex gap-2 ml-4 flex-wrap justify-evenly">
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >HTML</span
-              >
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >CSS</span
-              >
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >JavaScript</span
-              >
-            </div>
-
-            <div class="flex justify-around mb-4">
-              <p>
-                <a
-                  href="https://skiller969.github.io/clock/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-white border border-[#B6E36A] rounded-2xl p-2 text-xs"
-                  >View Website</a
-                >
-              </p>
-
-              <p>
-                <a
-                  href="https://github.com/Skiller969"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-white border border-[#B6E36A] rounded-2xl p-2 text-xs"
-                  >GitHub Profile</a
-                >
-              </p>
-            </div>
-          </div>
-        </div>
-        <!-- riight side -->
+          id="video-projects"
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+        ></div>
         <div
-          class="grid grid-cols-1 w-full gap-6 md:h-full md:overflow-y-auto md:pr-2 content-start"
-        >
-          <div
-            class="rounded-2xl border border-[#6C7A91]/25 bg-[#232934] p-6 flex flex-col mt-3"
-          >
-            <div>
-              <div
-                class="w-full h-[420px] rounded-xl bg-[#151920] flex items-center justify-center overflow-hidden mb-6"
-              >
-                <video
-                  src="/sample1.2_compresed (1).mp4"
-                  class="h-full aspect-9/16 object-cover rounded-lg"
-                  preload="metadata"
-                  controls
-                  playsinline
-                ></video>
-              </div>
-
-              <h3 class="text-lg font-semibold text-[#B6E36A] text-center mb-3">
-                Tiger Gentleman — Podcast Edit
-              </h3>
-
-              <p class="text-sm text-gray-400 text-center leading-relaxed mb-6">
-                I transformed a 21-second raw podcast clip into a high-retention
-                vertical story. It features custom layered visual scenes,
-                keyframed mask reveals, synced Hinglish captions, and a seamless
-                loop cut engineered for Reels and Shorts.
-              </p>
-            </div>
-
-            <div>
-              <div class="flex flex-wrap justify-center gap-2 mb-6">
-                <span
-                  class="px-3.5 py-1 text-xs rounded-full border border-[#6C7A91]/40 text-gray-300"
-                >
-                  CapCut Desktop
-                </span>
-                <span
-                  class="px-3.5 py-1 text-xs rounded-full border border-[#6C7A91]/40 text-gray-300"
-                >
-                  Keyframes &amp; Masks
-                </span>
-                <span
-                  class="px-3.5 py-1 text-xs rounded-full border border-[#6C7A91]/40 text-gray-300"
-                >
-                  Hinglish Captions
-                </span>
-                <span
-                  class="px-3.5 py-1 text-xs rounded-full border border-[#6C7A91]/40 text-gray-300"
-                >
-                  Loop Cut
-                </span>
-              </div>
-
-              <div class="flex justify-center gap-4">
-                <a
-                  href="https://instagram.com/sarthak.buildz"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="px-5 py-2 text-xs font-medium rounded-full border text-gray-200 border-[#B6E36A]"
-                >
-                  Watch on Instagram
-                </a>
-                <a
-                  href="/contact.html"
-                  class="px-5 py-2 text-xs font-medium rounded-full border text-gray-200 border-[#B6E36A]"
-                >
-                  Request an Edit
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
+          id="web-projects"
+          class="hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+        ></div>
       </section>
-      <!-- cta -->
-      <!-- Bottom CTA Bar -->
-      <div
-        class="w-full max-w-7xl mx-auto mt-3 px-6 py-4 rounded-2xl border border-[#6C7A91]/30 bg-[#1D222B] flex flex-col sm:flex-row items-center justify-between gap-4 shrink-0"
-      >
-        <div class="text-center sm:text-left">
-          <p class="text-white font-semibold text-base">
-            Need high-retention Reels or a fast website?
-          </p>
-          <p class="text-xs text-[#8e98a8]">
-            DM me on Instagram for quick replies, or send over your project
-            details.
-          </p>
-        </div>
 
-        <div class="flex items-center gap-3 shrink-0">
-          <a
-            href="https://instagram.com/sarthak.buildz"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="px-5 py-2.5 text-xs font-semibold rounded-full bg-[#B6E36A] text-[#111318]"
-          >
-            DM on Instagram ↗
-          </a>
-          <a
-            href="/src/contact.html"
-            class="px-5 py-2.5 text-xs font-medium rounded-full border border-[#6C7A91]/50 text-white"
-          >
-            Start a Project
-          </a>
-        </div>
-      </div>
       <footer
-        class="w-full max-w-7xl mx-auto mt-3 pt-3 border-t border-[#6C7A91]/20 flex items-center justify-between text-xs text-[#6C7A91] shrink-0"
+        class="w-full max-w-7xl mx-auto mt-auto pt-4 pb-2 border-t border-[#6C7A91]/20 flex items-center justify-between text-xs text-[#6C7A91] shrink-0"
       >
         <p>© 2026 Sarthak Pawar</p>
         <div class="flex items-center gap-4">
@@ -361,7 +112,7 @@
             >GitHub</a
           >
           <a
-            href="https://www.linkedin.com/in/sarthak-pawar-7b21392b/"
+            href="https://www.linkedin.com/in/sarthak-pawar-7b21392b6/"
             target="_blank"
             rel="noopener noreferrer"
             class="text-gray-300"
@@ -370,5 +121,6 @@
         </div>
       </footer>
     </main>
+    <script type="module" src="./projectInfo.js"></script>
   </body>
 </html>
