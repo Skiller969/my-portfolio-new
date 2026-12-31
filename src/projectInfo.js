@@ -140,7 +140,7 @@ const renderVideoCard = (project) => `
       <div class="w-full h-[420px] rounded-xl bg-[#151920] flex items-center justify-center overflow-hidden mb-4">
         <video
           src="${project.mediaSrc}"
-          class="h-full aspect-[9/16] object-cover rounded-lg"
+          class="h-full aspect-9/16 object-cover rounded-lg"
           preload="metadata"
           controls
           playsinline

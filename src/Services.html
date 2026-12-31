@@ -64,208 +64,387 @@
           </p>
         </div>
 
-        <div class="flex flex-col md:grid md:grid-cols-4 rounded-xl gap-8 mt-8">
-          <div
-            class="w-full max-w-2xl bg-[#1D222B] rounded-2xl flex flex-col gap-5 items-center px-4 py-8 border-2 border-[#6C7A91]"
+        <div
+          class="inline-flex items-center gap-3 p-1.5 rounded-2xl bg-[#1D222B] border border-[#6C7A91]/30"
+        >
+          <button
+            id="editServiceTab"
+            type="button"
+            class="px-5 py-2.5 rounded-xl text-sm font-medium transition-all cursor-pointer bg-[#B6E36A] text-[#111318]"
           >
-            <h1 class="text-white text-2xl">Business Website Development</h1>
-            <p class="text-[#A0A3AA]">
-              Build a professional online presence for your business with a
-              modern, responsive website.
-            </p>
-            <p class="text-white">What's included:</p>
-            <div class="flex flex-col items-start">
-              <ul class="text-[#B6E36A] list-disc flex flex-col gap-1.5">
-                <li>Custom website layout</li>
-                <li>Mobile-friendly design</li>
-                <li>Home, About, Services <br />and Contact pages</li>
-                <li>Navigation and interactive <br />elements</li>
-                <li>Basic SEO-friendly structure</li>
+            01 / Video Editing
+          </button>
+          <button
+            id="webServiceTab"
+            type="button"
+            class="px-5 py-2.5 rounded-xl text-sm font-medium transition-all cursor-pointer text-gray-300 hover:text-white"
+          >
+            02 / Web Development
+          </button>
+        </div>
+
+        <!-- Video Editing Services -->
+        <div
+          id="video-services"
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 w-full max-w-7xl mx-auto mt-8"
+        >
+          <!-- Card 1: Podcast & Long-Form Clips -->
+          <div
+            class="rounded-2xl border border-[#6C7A91]/40 bg-[#1D222B] p-6 flex flex-col justify-between text-center"
+          >
+            <div>
+              <h3 class="text-xl font-semibold text-[#F1F0EB] mb-3">
+                Podcast &amp; Clip Cuts
+              </h3>
+              <p class="text-sm text-[#8e98a8] leading-relaxed mb-6">
+                Turn long-form podcasts, interviews, or YouTube videos into
+                punchy, high-retention vertical clips built for Reels and
+                Shorts.
+              </p>
+
+              <h4 class="text-sm font-semibold text-[#F1F0EB] mb-3">
+                What's included:
+              </h4>
+              <ul
+                class="text-sm text-[#8e98a8] space-y-2 list-disc list-inside mb-6"
+              >
+                <li>Hook selection &amp; tight pacing cuts</li>
+                <li>Synced English / Hinglish captions</li>
+                <li>Keyframed zooms &amp; dynamic framing</li>
+                <li>Background music &amp; basic SFX</li>
+                <li>Seamless loop cuts for retention</li>
               </ul>
             </div>
-            <p class="text-lg text-white">Best for:</p>
-            <div class="text-sm flex gap-3 flex-wrap ml-3">
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Cafés</span
-              >
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >restaurants</span
-              >
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >shops</span
-              >
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >startups</span
-              >
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Small businesses</span
-              >
+
+            <div class="pt-4 border-t border-[#6C7A91]/20">
+              <h4 class="text-sm font-semibold text-[#F1F0EB] mb-1">
+                Best for:
+              </h4>
+              <p class="text-xs text-[#8e98a8]">
+                Podcasters, YouTubers &amp; coaches
+              </p>
             </div>
           </div>
 
+          <!-- Card 2: Creator & Influencer Reels -->
           <div
-            class="w-full max-w-2xl bg-[#1D222B] rounded-2xl flex flex-col gap-5 items-center px-4 py-8 border-2 border-[#6C7A91]"
+            class="rounded-2xl border border-[#6C7A91]/40 bg-[#1D222B] p-6 flex flex-col justify-between text-center"
           >
-            <h1 class="text-white text-2xl">Website Redesign</h1>
+            <div>
+              <h3 class="text-xl font-semibold text-[#F1F0EB] mb-3">
+                Creator &amp; Brand Reels
+              </h3>
+              <p class="text-sm text-[#8e98a8] leading-relaxed mb-6">
+                Scroll-stopping talking-head and lifestyle edits designed to
+                keep viewers watching from the first second to the final CTA.
+              </p>
 
-            <p class="text-[#A0A3AA]">
-              Give your existing website a cleaner, more modern look and improve
-              how it works across different devices.
-            </p>
-
-            <p class="text-white">What's included:</p>
-
-            <div class="flex flex-col items-start gap-4">
-              <ul class="text-[#B6E36A] list-disc flex flex-col gap-1.5">
-                <li>
-                  Layout and visual <br />
-                  improvements
-                </li>
-                <li>Mobile responsiveness</li>
-                <li>
-                  Typography and colour <br />
-                  improvements
-                </li>
-                <li>Navigation improvements</li>
-                <li>Basic usability <br />improvements</li>
+              <h4 class="text-sm font-semibold text-[#F1F0EB] mb-3">
+                What's included:
+              </h4>
+              <ul
+                class="text-sm text-[#8e98a8] space-y-2 list-disc list-inside mb-6"
+              >
+                <li>Clean jump cuts &amp; dead-air removal</li>
+                <li>Custom layered B-roll &amp; visuals</li>
+                <li>Mask reveals &amp; smooth transitions</li>
+                <li>Styled captions matching your vibe</li>
+                <li>Clean audio balancing &amp; SFX</li>
               </ul>
             </div>
 
-            <p class="text-lg text-white">Best for:</p>
-
-            <div class="text-sm flex gap-3 flex-wrap ml-3">
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Small businesses</span
-              >
-
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Personal brands</span
-              >
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Old websites</span
-              >
-
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Startups</span
-              >
+            <div class="pt-4 border-t border-[#6C7A91]/20">
+              <h4 class="text-sm font-semibold text-[#F1F0EB] mb-1">
+                Best for:
+              </h4>
+              <p class="text-xs text-[#8e98a8]">
+                Influencers, personal brands &amp; founders
+              </p>
             </div>
           </div>
 
+          <!-- Card 3: Captions & Polish -->
           <div
-            class="w-full max-w-2xl bg-[#1D222B] rounded-2xl flex flex-col gap-5 items-center px-4 py-8 border-2 border-[#6C7A91]"
+            class="rounded-2xl border border-[#6C7A91]/40 bg-[#1D222B] p-6 flex flex-col justify-between text-center"
           >
-            <h1 class="text-white text-2xl">Frontend Development</h1>
+            <div>
+              <h3 class="text-xl font-semibold text-[#F1F0EB] mb-3">
+                Captions &amp; Retention Polish
+              </h3>
+              <p class="text-sm text-[#8e98a8] leading-relaxed mb-6">
+                Already have a rough cut? I sharpen the pacing, add clean
+                Hinglish or English captions, and polish it so it actually
+                performs.
+              </p>
 
-            <p class="text-[#A0A3AA]">
-              Turn website ideas and designs into functional, interactive web
-              experiences using modern frontend technologies.
-            </p>
-
-            <p class="text-white">What's included:</p>
-
-            <div class="flex flex-col items-start">
-              <ul class="text-[#B6E36A] list-disc flex flex-col gap-1.5">
-                <li>
-                  HTML, CSS and JavaScript <br />
-                  development
-                </li>
-                <li>
-                  Responsive website <br />
-                  layouts
-                </li>
-                <li>
-                  Interactive buttons <br />
-                  and menus
-                </li>
-                <li>
-                  Forms and UI <br />
-                  components
-                </li>
-                <li>
-                  Frontend bug <br />
-                  fixes
-                </li>
+              <h4 class="text-sm font-semibold text-[#F1F0EB] mb-3">
+                What's included:
+              </h4>
+              <ul
+                class="text-sm text-[#8e98a8] space-y-2 list-disc list-inside mb-6"
+              >
+                <li>Animated word-by-word captions</li>
+                <li>Keyword highlights &amp; pop-ups</li>
+                <li>Light color &amp; audio cleanup</li>
+                <li>Subtle zooms to break visual monotony</li>
+                <li>Export ready for IG, TikTok &amp; YT</li>
               </ul>
             </div>
 
-            <p class="text-lg text-white">Best for:</p>
-
-            <div class="text-sm flex gap-3 flex-wrap ml-3">
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Individuals</span
-              >
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Small businesses</span
-              >
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Designers</span
-              >
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-                >Developers</span
-              >
+            <div class="pt-4 border-t border-[#6C7A91]/20">
+              <h4 class="text-sm font-semibold text-[#F1F0EB] mb-1">
+                Best for:
+              </h4>
+              <p class="text-xs text-[#8e98a8]">
+                Busy creators &amp; small businesses
+              </p>
             </div>
           </div>
 
+          <!-- Card 4: Monthly Content Retainers -->
           <div
-            class="w-full max-w-2xl bg-[#1D222B] rounded-2xl flex flex-col gap-5 items-center px-4 py-8 border-2 border-[#6C7A91]"
+            class="rounded-2xl border border-[#6C7A91]/40 bg-[#1D222B] p-6 flex flex-col justify-between text-center"
           >
-            <h1 class="text-white text-2xl">AI & Workflow Automation</h1>
+            <div>
+              <h3 class="text-xl font-semibold text-[#F1F0EB] mb-3">
+                Monthly Reels Package
+              </h3>
+              <p class="text-sm text-[#8e98a8] leading-relaxed mb-6">
+                Consistent, done-for-you short-form editing every month so you
+                can focus on recording while I handle the timeline.
+              </p>
 
-            <p class="text-[#A0A3AA]">
-              Simplify repetitive business tasks by connecting tools and
-              creating automated workflows that save time and effort.
-            </p>
-
-            <p class="text-white">What's included:</p>
-
-            <div class="flex flex-col items-start">
-              <ul class="text-[#B6E36A] list-disc flex flex-col gap-1.5">
-                <li>Form and lead automation</li>
-                <li>Spreadsheet automation</li>
-                <li>Automated email workflows</li>
-                <li>Connecting business tools <br />using APIs</li>
-                <li>AI-powered workflow <br />integrations</li>
+              <h4 class="text-sm font-semibold text-[#F1F0EB] mb-3">
+                What's included:
+              </h4>
+              <ul
+                class="text-sm text-[#8e98a8] space-y-2 list-disc list-inside mb-6"
+              >
+                <li>Batch delivery of 8–15+ vertical edits</li>
+                <li>Consistent style across every video</li>
+                <li>Priority turnaround times</li>
+                <li>Minor revisions included</li>
+                <li>Direct communication via WhatsApp/DM</li>
               </ul>
             </div>
 
-            <p class="text-lg text-white">Best for:</p>
+            <div class="pt-4 border-t border-[#6C7A91]/20">
+              <h4 class="text-sm font-semibold text-[#F1F0EB] mb-1">
+                Best for:
+              </h4>
+              <p class="text-xs text-[#8e98a8]">
+                Growing channels, agencies &amp; brands
+              </p>
+            </div>
+          </div>
+        </div>
 
-            <div class="text-sm flex gap-3 flex-wrap ml-3">
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-              >
-                Small businesses
-              </span>
+        <div id="webServiceContainer" class="hidden">
+          <div
+            class="flex flex-col md:grid md:grid-cols-4 rounded-xl gap-8 mt-8"
+          >
+            <div
+              class="w-full max-w-2xl bg-[#1D222B] rounded-2xl flex flex-col gap-5 items-center px-4 py-8 border-2 border-[#6C7A91]"
+            >
+              <h1 class="text-white text-2xl">Business Website Development</h1>
+              <p class="text-[#A0A3AA]">
+                Build a professional online presence for your business with a
+                modern, responsive website.
+              </p>
+              <p class="text-white">What's included:</p>
+              <div class="flex flex-col items-start">
+                <ul class="text-[#A0A3AA] list-disc flex flex-col gap-1.5">
+                  <li>Custom website layout</li>
+                  <li>Mobile-friendly design</li>
+                  <li>Home, About, Services <br />and Contact pages</li>
+                  <li>Navigation and interactive <br />elements</li>
+                  <li>Basic SEO-friendly structure</li>
+                </ul>
+              </div>
+              <p class="text-lg text-white">Best for:</p>
+              <div class="text-sm flex gap-3 flex-wrap ml-3">
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                  >Cafés</span
+                >
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                  >restaurants</span
+                >
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                  >shops</span
+                >
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                  >startups</span
+                >
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                  >Small businesses</span
+                >
+              </div>
+            </div>
 
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-              >
-                Online businesses
-              </span>
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-              >
-                Startups
-              </span>
+            <div
+              class="w-full max-w-2xl bg-[#1D222B] rounded-2xl flex flex-col gap-5 items-center px-4 py-8 border-2 border-[#6C7A91]"
+            >
+              <h1 class="text-white text-2xl">Website Redesign</h1>
 
-              <span
-                class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
-              >
-                Freelancers
-              </span>
+              <p class="text-[#A0A3AA]">
+                Give your existing website a cleaner, more modern look and
+                improve how it works across different devices.
+              </p>
+
+              <p class="text-white">What's included:</p>
+
+              <div class="flex flex-col items-start gap-4">
+                <ul class="text-[#A0A3AA] list-disc flex flex-col gap-1.5">
+                  <li>
+                    Layout and visual <br />
+                    improvements
+                  </li>
+                  <li>Mobile responsiveness</li>
+                  <li>
+                    Typography and colour <br />
+                    improvements
+                  </li>
+                  <li>Navigation improvements</li>
+                  <li>Basic usability <br />improvements</li>
+                </ul>
+              </div>
+
+              <p class="text-lg text-white">Best for:</p>
+
+              <div class="text-sm flex gap-3 flex-wrap ml-3">
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                  >Small businesses</span
+                >
+
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                  >Personal brands</span
+                >
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                  >Old websites</span
+                >
+
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                  >Startups</span
+                >
+              </div>
+            </div>
+
+            <div
+              class="w-full max-w-2xl bg-[#1D222B] rounded-2xl flex flex-col gap-5 items-center px-4 py-8 border-2 border-[#6C7A91]"
+            >
+              <h1 class="text-white text-2xl">Frontend Development</h1>
+
+              <p class="text-[#A0A3AA]">
+                Turn website ideas and designs into functional, interactive web
+                experiences using modern frontend technologies.
+              </p>
+
+              <p class="text-white">What's included:</p>
+
+              <div class="flex flex-col items-start">
+                <ul class="text-[#A0A3AA] list-disc flex flex-col gap-1.5">
+                  <li>
+                    HTML, CSS and JavaScript <br />
+                    development
+                  </li>
+                  <li>
+                    Responsive website <br />
+                    layouts
+                  </li>
+                  <li>
+                    Interactive buttons <br />
+                    and menus
+                  </li>
+                  <li>
+                    Forms and UI <br />
+                    components
+                  </li>
+                  <li>
+                    Frontend bug <br />
+                    fixes
+                  </li>
+                </ul>
+              </div>
+
+              <p class="text-lg text-white">Best for:</p>
+
+              <div class="text-sm flex gap-3 flex-wrap ml-3">
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                  >Individuals</span
+                >
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                  >Small businesses</span
+                >
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                  >Designers</span
+                >
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                  >Developers</span
+                >
+              </div>
+            </div>
+
+            <div
+              class="w-full max-w-2xl bg-[#1D222B] rounded-2xl flex flex-col gap-5 items-center px-4 py-8 border-2 border-[#6C7A91]"
+            >
+              <h1 class="text-white text-2xl">AI & Workflow Automation</h1>
+
+              <p class="text-[#A0A3AA]">
+                Simplify repetitive business tasks by connecting tools and
+                creating automated workflows that save time and effort.
+              </p>
+
+              <p class="text-white">What's included:</p>
+
+              <div class="flex flex-col items-start">
+                <ul class="text-[#A0A3AA] list-disc flex flex-col gap-1.5">
+                  <li>Form and lead automation</li>
+                  <li>Spreadsheet automation</li>
+                  <li>Automated email workflows</li>
+                  <li>Connecting business tools <br />using APIs</li>
+                  <li>AI-powered workflow <br />integrations</li>
+                </ul>
+              </div>
+
+              <p class="text-lg text-white">Best for:</p>
+
+              <div class="text-sm flex gap-3 flex-wrap ml-3">
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                >
+                  Small businesses
+                </span>
+
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                >
+                  Online businesses
+                </span>
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                >
+                  Startups
+                </span>
+
+                <span
+                  class="rounded-2xl border border-[#6C7A91] text-white px-2 py-2 text-sm"
+                >
+                  Freelancers
+                </span>
+              </div>
             </div>
           </div>
         </div>
